@@ -119,12 +119,13 @@ a { color: var(--color-ink); }
 .cat--word small { display: block; margin-top: var(--space-md); font-size: var(--text-md); color: var(--color-paper); }
 
 /* lamps */
-.lamps { position: relative; min-height: 110dvh; display: grid; align-items: end; overflow: clip; background: var(--color-ink); }
-.lamps > .frame { position: absolute; inset: 0; background: var(--color-ink); }
-.lamps > .frame::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, var(--color-ink) 0%, var(--color-ink-60) 35%, var(--color-ink-0) 70%); }
-.lamps .container { position: relative; z-index: 1; padding-block: var(--section-gap); }
+.lamps { position: relative; padding-block: var(--section-gap); overflow: clip; background: var(--color-ink); }
+.lamps__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 420px); gap: var(--space-xl); align-items: end; }
+.lamps__text { padding-bottom: var(--space-lg); }
 .lamps h2 { color: var(--color-paper); max-width: 16ch; }
 .lamps p { margin-top: var(--space-md); color: var(--color-paper); font-size: var(--text-lead); max-width: 36ch; }
+.lamps .frame { margin: 0; aspect-ratio: 382 / 510; overflow: hidden; border-radius: 999px 999px 0 0; background: var(--color-ink-60); }
+.lamps .frame img { object-fit: cover; object-position: 50% 40%; }
 
 /* juices */
 .juice { padding-block: var(--section-gap-s); overflow: clip; border-bottom: 2px solid var(--color-ink); }
@@ -254,8 +255,8 @@ a { color: var(--color-ink); }
   .cat li b { margin-left: auto; flex-shrink: 0; }
   .cat--word { padding: var(--space-xl) var(--space-lg); }
 
-  .lamps { min-height: 78dvh; }
-  .lamps > .frame img { object-position: 40% 50%; }
+  .lamps__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); }
+  .lamps .frame { max-width: 360px; justify-self: center; width: 100%; }
   .juice__note { font-size: var(--text-md); }
   .cater .actions .btn, .visit .actions .btn { width: 100%; justify-content: center; }
   .cater .actions, .visit .actions { flex-direction: column; }

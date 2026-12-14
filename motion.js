@@ -106,8 +106,8 @@
   });
 
   // lamps: the window opens, the photo drifts
-  gsap.fromTo('.lamps > .frame', { clipPath: 'inset(16% 10% 16% 10% round 48px)' }, { clipPath: 'inset(0% 0% 0% 0% round 0px)', ease: 'none', scrollTrigger: { trigger: '.lamps', start: 'top 85%', end: 'top 5%', scrub: true } });
-  gsap.fromTo('.lamps img', { yPercent: -10, scale: 1.2 }, { yPercent: 6, scale: 1.02, ease: 'none', scrollTrigger: { trigger: '.lamps', start: 'top bottom', end: 'bottom top', scrub: true } });
+  gsap.fromTo('.lamps .frame', { clipPath: 'inset(22% 14% 0% 14%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none', scrollTrigger: { trigger: '.lamps', start: 'top 85%', end: 'top 25%', scrub: true } });
+  gsap.fromTo('.lamps img', { yPercent: -3, scale: 1.1 }, { yPercent: 3, scale: 1.07, ease: 'none', scrollTrigger: { trigger: '.lamps', start: 'top bottom', end: 'bottom top', scrub: true } });
 
   // juices slide past in opposite directions
   gsap.fromTo('.row:nth-child(odd)', { xPercent: 0 }, { xPercent: -30, ease: 'none', scrollTrigger: { trigger: '.juice', start: 'top bottom', end: 'bottom top', scrub: true } });
